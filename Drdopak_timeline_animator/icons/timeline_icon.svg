@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#2c3e50" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <line x1="3" y1="5" x2="21" y2="5" stroke="#7f8c8d" stroke-dasharray="2 1"></line>
+  <line x1="3" y1="12" x2="21" y2="12" stroke="#7f8c8d" stroke-dasharray="2 1"></line>
+  <line x1="3" y1="19" x2="21" y2="19" stroke="#7f8c8d" stroke-dasharray="2 1"></line>
+  
+  <polygon points="6 2 9 5 6 8 3 5" fill="#e67e22" stroke="#d35400" stroke-width="1"></polygon>
+  <polygon points="16 9 19 12 16 15 13 12" fill="#e67e22" stroke="#d35400" stroke-width="1"></polygon>
+  <polygon points="10 16 13 19 10 22 7 19" fill="#e67e22" stroke="#d35400" stroke-width="1"></polygon>
+</svg>
